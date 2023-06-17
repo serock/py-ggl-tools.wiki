@@ -11,7 +11,7 @@ The `pcfg` CSV file has the following information for each parameter:
 5. Flash offset (the offset in bytes from the beginning of the image in the `paramconfig` file)
 
 Indices are generally sequential; however, there are gaps.
-For example, the 121 parameters of the D-Link DHP-700AV 1.01.B01 firmware in the United States have indices that range from 0 to 136;
+For example, the 121 parameters of the D-Link DHP-700AV 1.01.B01 North American firmware have indices that range from 0 to 136;
 no parameter has an index of 32, 66, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 91, or 102.
 
 ## File format
