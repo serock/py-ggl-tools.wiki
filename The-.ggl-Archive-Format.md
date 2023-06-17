@@ -19,7 +19,7 @@ pcfg.13394.csv
 ```
 
 However, some older `.ggl` archives do not have a `pcfg` CSV file.
-One example is the D-Link DHP-700AV 1.01.B01 firmware upgrade in the United States.
+One example is the D-Link DHP-700AV 1.01.B01 North American firmware upgrade.
 
 ```
 $ tar tf DHP-700AV_REVA_FW101b01_duna_.ggl
